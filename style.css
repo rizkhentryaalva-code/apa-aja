@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    position: relative;
+    background-color: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(220, 120, 160, 0.15);
+}
+
+.container::before {
+    content: "🌼";
+    position: absolute;
+    top: -18px;
+    right: 20px;
+    font-size: 27px;
+}
+
+.container::after {
+    content: "✨";
+    position: absolute;
+    bottom: -15px;
+    left: 20px;
+    font-size: 25px;
+}
+
+h1 {
+    text-align: center;
+    color: #d96b96;
+    margin-bottom: 10px;
+}
+
+.deskripsi {
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 7px;
+    color: #666;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #f1c5d5;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #e88bad;
+}
+
+button {
+    padding: 13px;
+    background-color: #e88bad;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d96b96;
+}
+
+#hasil {
+    margin-top: 20px;
+    line-height: 1.8;
+    color: #666;
+}
